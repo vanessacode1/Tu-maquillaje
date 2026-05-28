@@ -1,0 +1,293 @@
+:root {
+    --color-principal: #f15ca6;
+    --negro : #000000 ;
+    --blanco:#ffffff;
+    --rosado:#FA0A76;
+}
+
+html{
+    font-size: 62.5%;
+    box-sizing: border-box;
+}
+
+body {
+   font-size: 16px;
+   font-family: Georgia, 'Times New Roman', Times, serif ;
+}
+
+.contenedor {
+    width: 1400rem ;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+ .fondo{
+    background: var(--color-principal);
+}
+ .logo img {
+    display: block;
+}
+
+ .nav-principal{
+display: flex;
+justify-content: space-around;
+ }
+
+ .nav-principal a {
+    color: var(--blanco);
+    font-size: 10 rem ;
+    font-weight: bolder;
+    text-decoration: none;
+    padding: 2rem ;
+ } 
+
+ .nav-principal a:hover{
+    height: 20px;
+    width: 70px;
+    background: var(--negro);
+ }
+
+ .titulo-seccion {
+    font-size: 2rem;
+    color: var(--negro);
+    text-align: center;
+}
+
+.tarjeta-producto, .categoria {
+    background: #ffffff;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(233, 228, 228, 0.1);
+    text-align: center;
+}
+
+.pie-pagina {
+    background-color: var(--color-principal);
+    color: var(--negro);
+    padding: 1rem 0 1rem;
+    margin-top: 1rem;
+}
+/*-------carrito-----*/
+logo {
+    display: block;
+    align-items: center;
+}
+
+.cabecera {
+    padding: 1rem 0;
+    border-bottom: 1px solid #000000;
+    margin-bottom: 2rem;
+}
+.titulo{
+    align-items: block;
+}
+
+.cabecera .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/*-------Favorito------*/
+.For{
+    text-align: center;
+    font-size: 40px;
+}
+
+.Producto{
+    background: #ffffff;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(233, 228, 228, 0.1);
+    text-align: center;
+}
+/*-------Maquillaje------*/
+.logo img {
+    display: block;
+}
+.nave{
+
+    align-items: center;
+}
+.contenedor2 {
+    width: 1400rem ;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+ .fondo{
+    background: var(--color-principal);
+}
+
+.maqui{
+    background: #ffffff;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(233, 228, 228, 0.1);
+    text-align: center;
+} 
+/*--------Formulario-------*/
+.header-top {
+    background-color: var(--color-negro);
+    height: 120px;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    position: relative;
+}
+
+.icono-usuarios {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    width: 30px;
+    height: 30px;
+}
+
+.logo {
+    margin: 30px 0 40px;
+    text-align: center;
+}
+
+.logo img {
+    max-width: 200px;
+    height: auto;
+}
+
+.titulo {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    font-size: 14px;
+    margin-bottom: 30px;
+    opacity: 0.8;
+}
+
+.boton {
+    width: 320px;
+    padding: 15px 0;
+    background-color: var(--blanco);
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.separador {
+    margin: 10px 0 20px;
+    font-size: 14px;
+}
+
+footer {
+    background-color: var(--color-principal);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+}
+
+.texto-footer p {
+    margin: 2px 0;
+}
+
+/* ---------- CABECERA ---------- */
+
+
+.cabecera .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.navegacion ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.navegacion a {
+    text-decoration: none;
+    color: var(--color-principal);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.navegacion a:hover {
+    color: var(--color-principal);
+    border-bottom: 2px solid var(--color-principal);
+}
+
+.usuario {
+    color: var(--color-gris);
+    font-style: italic;
+}
+
+ .nav link {
+     background: #ffffff;
+ }
+
+
+.grid-productos, .grid-categorias {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+}
+
+
+.lista-carrito {
+    margin: 2rem 0;
+}
+
+.item-carrito {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #000000;
+}
+
+.total-carrito {
+    text-align: right;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+}
+
+.fila-pie {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.columna-pie h3 {
+    margin-bottom: 1rem;
+    color: var(--color-secundario);
+}
+
+.columna-pie ul {
+    list-style: none;
+}
+
+.columna-pie a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.columna-pie a:hover {
+    color: var(--rosado);
+}
